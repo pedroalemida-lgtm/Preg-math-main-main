@@ -89,7 +89,7 @@ export default function Topbar() {
 
       <div className="topbar-right">
         {/* Formulário de busca de questões */}
-        <form className="search-form" onSubmit={handleSearchSubmit}>
+        <form className="search-form" role="search" onSubmit={handleSearchSubmit}>
           <input
             type="text"
             className="search-input"
