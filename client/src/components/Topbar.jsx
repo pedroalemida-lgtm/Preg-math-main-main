@@ -93,6 +93,7 @@ export default function Topbar() {
           <input
             type="text"
             className="search-input"
+            aria-label="Buscar questões"
             placeholder="Buscar..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
