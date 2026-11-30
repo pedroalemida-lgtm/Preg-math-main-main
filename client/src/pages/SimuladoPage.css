@@ -15,7 +15,7 @@
 }
 
 .simulado-box-header {
-  background: #ff7a00;
+  background: var(--orange);
   padding: 2rem;
   text-align: center;
 }
@@ -59,13 +59,13 @@
 .custom-input {
   width: 100%;
   padding: 0.8rem 1.2rem;
-  border: 3px solid #ff7a00;
+  border: 3px solid var(--orange);
   border-radius: 999px;
   font-size: 1.1rem;
   font-weight: 600;
   background: rgba(255,255,255,0.4);
   color: #333;
-  box-shadow: 0 4px 0px #cf6300;
+  box-shadow: 0 4px 0px var(--orange-dark);
   outline: none;
 }
 
@@ -76,8 +76,8 @@
 :root[data-theme='dark'] .custom-input {
   background: #4a5c6a;
   color: white;
-  border-color: #ff7a00;
-  box-shadow: 0 4px 0px #cf6300;
+  border-color: var(--orange);
+  box-shadow: 0 4px 0px var(--orange-dark);
 }
 
 :root[data-theme='dark'] .custom-input::placeholder {
@@ -93,13 +93,13 @@
 
 .qty-ex {
   padding: 0.8rem 1.2rem;
-  border: 3px solid #ff7a00;
+  border: 3px solid var(--orange);
   border-radius: 999px;
   font-size: 1.2rem;
   font-weight: 700;
   background: rgba(255,255,255,0.4);
   color: #333;
-  box-shadow: 0 4px 0px #cf6300;
+  box-shadow: 0 4px 0px var(--orange-dark);
   user-select: none;
 }
 
@@ -110,7 +110,7 @@
 
 .qty-btn {
   padding: 0.8rem 1.4rem;
-  border: 3px solid #ff7a00;
+  border: 3px solid var(--orange);
   border-radius: 999px;
   font-size: 1.2rem;
   font-weight: 700;
@@ -123,7 +123,7 @@
 
 .qty-btn:active {
   transform: translateY(4px);
-  box-shadow: 0 0 0px #cf6300;
+  box-shadow: 0 0 0px var(--orange-dark);
 }
 
 :root[data-theme='dark'] .qty-btn {
@@ -132,7 +132,7 @@
 }
 
 .qty-btn.selected {
-  background: #ff7a00;
+  background: var(--orange);
   color: white;
 }
 
@@ -154,13 +154,13 @@
 .custom-checkbox {
   width: 24px;
   height: 24px;
-  border: 3px solid #ff7a00;
+  border: 3px solid var(--orange);
   border-radius: 4px;
   background: #e39d5e;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 2px 0px #cf6300;
+  box-shadow: 0 2px 0px var(--orange-dark);
 }
 
 :root[data-theme='dark'] .custom-checkbox {
@@ -205,15 +205,15 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  background: #ff7a00;
+  background: var(--orange);
   color: #000;
-  border: 2px solid #a34e00;
+  border: 2px solid var(--orange-dark);
   padding: 0.8rem 2rem;
   border-radius: 12px;
   font-size: 1.8rem;
   font-weight: 800;
   cursor: pointer;
-  box-shadow: 0 4px 0px #a34e00;
+  box-shadow: 0 4px 0px var(--orange-dark);
   transition: transform 0.1s, box-shadow 0.1s;
 }
 
@@ -223,7 +223,7 @@
 
 .simulado-submit-btn:active {
   transform: translateY(4px);
-  box-shadow: 0 0 0px #a34e00;
+  box-shadow: 0 0 0px var(--orange-dark);
 }
 
 .questions-list {

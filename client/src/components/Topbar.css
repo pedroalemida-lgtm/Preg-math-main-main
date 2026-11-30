@@ -140,7 +140,7 @@
 
 .topbar-login-btn {
   background: #ffffff;
-  color: var(--orange, #ff7900);
+  color: var(--orange);
   padding: 0.45rem 1rem;
   border-radius: 999px;
   font-weight: 700;
@@ -156,7 +156,7 @@
 
 .topbar-login-btn:hover {
   background: #fff4ec;
-  color: var(--orange-dark, #df6900);
+  color: var(--orange-dark);
   transform: translateY(-1px);
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }

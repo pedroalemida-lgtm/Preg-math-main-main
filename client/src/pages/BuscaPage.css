@@ -8,7 +8,7 @@
 }
 
 .busca-header {
-  background: #ff7a00;
+  background: var(--orange);
   padding: 2rem;
   border-radius: 12px;
   width: 100%;
@@ -67,7 +67,7 @@
 }
 
 .pagination-controls button {
-  background: #ff7a00;
+  background: var(--orange);
   color: white;
   border: none;
   padding: 0.6rem 1.5rem;
@@ -75,13 +75,13 @@
   font-weight: 600;
   font-size: 1.1rem;
   cursor: pointer;
-  box-shadow: 0 4px 0px #cf6300;
+  box-shadow: 0 4px 0px var(--orange-dark);
   transition: transform 0.1s, box-shadow 0.1s;
 }
 
 .pagination-controls button:active {
   transform: translateY(4px);
-  box-shadow: 0 0 0px #cf6300;
+  box-shadow: 0 0 0px var(--orange-dark);
 }
 
 .pagination-controls button:disabled {

@@ -15,7 +15,7 @@
 .theme-card:hover,
 .theme-card:focus {
   transform: translateY(-3px);
-  border-color: #ffa000;
+  border-color: var(--orange);
   background: #fffaf5;
   box-shadow: 0 12px 24px rgba(15, 23, 42, 0.14);
 }

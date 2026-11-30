@@ -13,6 +13,8 @@
 }
 
 :root[data-theme='dark'] {
+  --orange: #d96b05;
+  --orange-dark: #b65300;
   --paper: #10181b;
   --surface: #1d2a30;
   --surface-strong: #e6d8b8;
