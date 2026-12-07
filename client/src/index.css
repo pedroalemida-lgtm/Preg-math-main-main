@@ -29,6 +29,17 @@ body,
 #root {
   margin: 0;
   min-height: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+html {
+  min-width: 320px;
+}
+
+body,
+#root {
+  width: 100%;
 }
 
 body {
@@ -39,6 +50,19 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+mjx-container {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -46,6 +70,10 @@ body {
 button,
 input {
   font: inherit;
+}
+
+input {
+  min-width: 0;
 }
 
 button:not(:disabled) {
